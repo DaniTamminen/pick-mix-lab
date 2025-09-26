@@ -1,0 +1,108 @@
+/* styles.css */
+
+/* Define candy-inspired brand colors */
+:root {
+  --brand-color: #ff4d6d; /* bright candy red */
+  --accent-blue: #4da6ff;
+  --pastel-pink: #ffe4ec;
+  --pastel-yellow: #fff9d9;
+  --pastel-mint: #e4fff1;
+  --text-dark: #333333;
+}
+
+/* General text and background */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: var(--text-dark);
+  background-color: var(--pastel-pink);
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.navbar {
+  background-color: var(--pastel-yellow) !important;
+}
+
+.navbar-brand {
+  color: var(--brand-color) !important;
+  font-weight: bold;
+}
+
+.navbar-nav .nav-link {
+  color: var(--text-dark) !important;
+  font-weight: 500;
+}
+
+.navbar-nav .nav-link:hover {
+  color: var(--brand-color) !important;
+}
+
+/* Hero section */
+header {
+  background: linear-gradient(135deg, var(--pastel-pink), var(--pastel-mint));
+}
+
+header h1 {
+  color: var(--brand-color);
+}
+
+header p {
+  font-size: 1.2rem;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--brand-color);
+  border: none;
+  font-weight: bold;
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-blue);
+}
+
+/* Section styling */
+section {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+#about {
+  background-color: var(--pastel-mint);
+}
+
+#products {
+  background-color: var(--pastel-yellow);
+}
+
+#services {
+  background-color: var(--pastel-pink);
+}
+
+/* Cards */
+.card {
+  border: 2px solid var(--pastel-mint);
+  border-radius: 12px;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--brand-color);
+}
+
+/* Services icons */
+#services i {
+  color: var(--brand-color);
+}
+
+/* Footer */
+footer {
+  background-color: var(--brand-color);
+  color: white;
+}
+
+footer p {
+  margin: 0.3rem 0;
+}
